@@ -123,4 +123,4 @@ On lance avec `python agent_vocal.py` : Entrée pour parler, Entrée pour arrêt
 
 ## Bilan
 
-Un agent vocal fonctionnel en une soirée, pour quelques centimes par question. Prochaine étape : garder la mémoire entre les questions avec `ClaudeSDKClient`.
+Un agent vocal fonctionnel en quelque minute seulement, pour quelques centimes par question. Prochaine étape : garder la mémoire entre les questions avec `ClaudeSDKClient`.
